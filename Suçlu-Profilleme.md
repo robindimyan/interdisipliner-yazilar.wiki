@@ -33,7 +33,7 @@ Bir seri suçlunun olay yerinde gerçekleştirebileceği eylemleri (Actions) ü�
 2. **Modus Operandi:** Suçu gerçekleştirme şekli, operasyonel faydası sebebiyle gerçekleştirilmiş eylemlerden oluşur. Örn: kurbanını kaçırmadan önce bayıltmak, domuz bağıyla bağlamak v.s.
 3. **İmza:** Amaca hizmet etmeyen, yalnızca duygusal tatmin amacıyla gerçekleştirilmiş eylemler. Örn: öldürmeden önce kurbana işkence etmek, öldürdüğü kurbanlardan parça almak v.s.
 
-[Resim gelecek]
+![](https://raw.githubusercontent.com/robindimyan/interdisipliner-yazilar/master/statics/Picture1.png)
 
 Faili tanımamıza olanak sağlayacak, profilini çıkarırken baz alacağımız davranışlar M.O. ve imza türündeki davranışlardır. Bu bağlamdan bakıldığında profilleme sürecini beş adımda özetleyebiliriz.
 
