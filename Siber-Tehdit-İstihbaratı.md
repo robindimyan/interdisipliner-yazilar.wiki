@@ -54,6 +54,7 @@ Bu sorular yanıtlandığında bize ilk sorulan sorunun da yanıtına ulaşmış
 
 İstihbarat hedefleri ise, yukarıda sıraladığımız soruların yanıtlanması için ihtiyaç duyulan şeylerdir. Örneğin 1. sorunun cevabına aktörlerin birbirleriyle iletişim kurduğu sosyal mecraların izlenmesi yoluyla ulaşmak mümkündür. Bu durumda istihbaratın hedeflerinden bir tanesi bu mecraları bir şekilde izlemek olacaktır. 
 
+
 ## Haber Alma Faaliyetleri
 İstihbarat hedefleri belirlendikten sonra bu hedeflere yönelik bir veya birkaç haber alma kanalı oluşturulur. İstihbaratta haber alma yöntemlerini birkaç alt-alan altında toplamak mümkündür. OSINT (Açık kaynak istihbaratı), CYBINT (Siber istihbarat), HUMINT (İnsana dayalı istihbarat), SIGINT (Sinyal istihbaratı) bunlardan sadece birkaçıdır. Bu alt-disiplinlerin her biri kendi içerisinde birçok farklı yöntemi barındırmaktadır.
 
