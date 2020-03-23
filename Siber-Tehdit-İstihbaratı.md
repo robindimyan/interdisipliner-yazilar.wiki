@@ -17,7 +17,8 @@ Bir tehdidin bir zafiyeti istismar etmesi sonucu oluşacak potansiyel kayıp, ha
 
 ## Bilgi Piramidi
 İstihbaratın tanımına girmeden önce göz atmamız gereken diğer bir konsept bilgi piramididir.
-[Resim gelecek]
+
+![](https://raw.githubusercontent.com/robindimyan/interdisipliner-yazilar/master/statics/bilgipiramidi.png)
 
 Bilgi piramidi; veri, malumat, bilgi ve irfan arasındaki ilişkiyi hiyerarşi biçiminde tanımlayan bir modeldir. Bu modele göre;
 
@@ -30,7 +31,7 @@ Bilgi piramidi; veri, malumat, bilgi ve irfan arasındaki ilişkiyi hiyerarşi b
 **İrfan:** Bilginin ‘neden’ sorusu yöneltilerek işlenmesiyle irfan elde edilir. Verinin en rafine halidir. Telefonun nasıl çalıştığını bilen birisi ‘Telefonlarda sesi iletmek için neden bakır kablo kullanılır?’ sorusunun yanıtını aldığında (bakırın ucuz bir maden olması) artık telefona dair irfana sahiptir.
 Bilgi ile irfan arasındaki farkı en güzel açıklayan cümle kanımca şudur; “Bilgi, bir şeyi doğru yapmamızı, irfan ise doğru olanı yapmamızı sağlar”. Bu cümleden de anlaşılacağı üzere bilgi operasyonel, irfan ise stratejik öneme sahiptir. Bu bağlamda malumatın da taktik öneme sahip olduğunu söylemek mümkündür.
 
-[Resim gelecek]
+![](https://raw.githubusercontent.com/robindimyan/interdisipliner-yazilar/master/statics/dataincontext.png)
 
 
 ## İstihbarat Nedir
@@ -38,7 +39,7 @@ Bilgi ile irfan arasındaki farkı en güzel açıklayan cümle kanımca şudur;
 
 İstihbaratın üretilmesi “İstihbarat çarkı” olarak adlandırılan bir süreç sonucunda gerçekleşmektedir. Daha farklı çeşitleri olmasına karşın süreç genel itibariyle aşağıdaki şekildedir.
 
-[Resim gelecek]
+![](https://raw.githubusercontent.com/robindimyan/interdisipliner-yazilar/master/statics/istihbaratcarki.png)
 
 ### İstihbarat Hedefinin Belirlenmesi
 Her istihbarat çalışması bir soru ile başlar. Bu soru bazen tüketiciden bir talep olarak gelebilir veya istihbarat üretme sürecinde analistin araştırılması gereken bir problemi öngörmesi sonucu oluşabilir. Siber tehdit istihbaratının hedefini şu şekilde özetleyebiliriz; “Bir kurumun varlıklarına, bilişim sistemleri aracılığıyla zarar verebilecek her türlü tehdit unsuru hakkında istihbarat üretmek”.
@@ -56,7 +57,7 @@ Bu sorular yanıtlandığında bize ilk sorulan sorunun da yanıtına ulaşmış
 ## Haber Alma Faaliyetleri
 İstihbarat hedefleri belirlendikten sonra bu hedeflere yönelik bir veya birkaç haber alma kanalı oluşturulur. İstihbaratta haber alma yöntemlerini birkaç alt-alan altında toplamak mümkündür. OSINT (Açık kaynak istihbaratı), CYBINT (Siber istihbarat), HUMINT (İnsana dayalı istihbarat), SIGINT (Sinyal istihbaratı) bunlardan sadece birkaçıdır. Bu alt-disiplinlerin her biri kendi içerisinde birçok farklı yöntemi barındırmaktadır.
 
-[Resim Gelecek]
+![](https://raw.githubusercontent.com/robindimyan/interdisipliner-yazilar/master/statics/ctidisiplinler.png)
 
 Bu bağlamda STİ, istihbarat süreci sırasında birçok farklı alt-alandan yararlanabilir.
 
