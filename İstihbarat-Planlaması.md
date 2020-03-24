@@ -66,7 +66,7 @@ Bu aşamada ihtiyacınız olan bilgiyi alacağınız kaynaklar tanımlanır.
 * * * BK: Log dosyalarının "Kaynak IP" alanı
 
 
-## Adım-4: Bilgi Toplama ve Analiz
+## Adım-4: Bilgi Toplama ve Analiz
 Bu döngünün ilk üç aşamasına “Planlama Aşaması” denir. Esasen aradığımızı, nerede bulacağımızı ve nasıl elde edeceğimizi tanımlıyoruz. Bundan sonra toplama ve analiz aşamaları gelir. Bilgi kaynaklarının türüne ve misyon amacına bağlı olarak, toplama ve analiz yöntemleri farklı olabilir. Ana odağımız planlama olduğundan analiz aşamasından bu makalede bahsedilmeyecektir.
 
 
