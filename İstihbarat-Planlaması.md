@@ -1,3 +1,5 @@
+**For English version of this text:** https://cyberstruggle.org/intelligence-planning/
+
 “İstihbarat” faaliyetlerinin genellikle sadece devlet kurumları tarafından icra edildiği varsayılır. Ancak, siber güvenlik alanında, düşündüğünüzden daha fazla uygulanır. Sıradan bir SOC ortamında, örneğin; alarm triyajı, vaka soruşturması, penetrasyon testi ve tehdit istihbaratı, istihbarat üretiminin farklı biçimleridir.
 
 Bu ilkeleri çok sık uyguluyoruz. Buna rağmen çok azımız istihbarat döngüsünün nasıl işlediğinin farkındayız. Halbuki bu bilgiyi tatbik ederek, (bir soruşturma gibi) belirsizlik zamanlarında kendimizi daha iyi yönlendirebilir, daha nokta atışı hedefler tanımlayabilir ve daha iyi sonuçlar alabiliriz. Şimdi, bu sürecin nasıl işlediğine bir göz atalım.
