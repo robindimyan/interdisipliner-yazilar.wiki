@@ -12,4 +12,4 @@ Saldırının nasıl meydana geleceği belirsizdir. Siber saldırılarda kullan�
 
 Bahsi geçen belirsizliklerle mücadele edebilmek için kimisi farklı disiplinlerden ithal edilmiş birtakım yaklaşımlar önerilmektedir. Yazımızın ilerleyen bölümlerinde bu yaklaşımların her birini incelemeye alacağız.
 
-[Resim gelecek]
+![](https://raw.githubusercontent.com/robindimyan/interdisipliner-yazilar/master/statics/uncertainty.png)
