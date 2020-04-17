@@ -80,4 +80,5 @@ Sizlere suçlu profillemeyle ilgili bir bakış açısı kazandırmaya çalışt
 
 ## Kaynakça
 [1]: http://www.hurriyet.com.tr/su-seri-katil-meselesi-5419778 – Şu Seri Katil Meselesi, Prof. Dr. Sevil ATASOY (Kasım 2006)
+
 [2]: https://www.researchgate.net/publication/304347485_Psychological_profiling_Does_it_actually_work - Psychological profiling: Does it actually work?, James C. Oleson (Haziran 1996)
