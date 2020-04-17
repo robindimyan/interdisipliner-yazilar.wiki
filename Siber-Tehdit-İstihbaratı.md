@@ -1,5 +1,5 @@
 ## Giriş
-Herkese selamlar. Bu yazımda adını sıkça duyduğumuz **Siber Tehdit İstihbaratı (STİ veya CTI)** ile ilgili temel kavramları siz saygıdeğer okurlara dilim döndüğünce açıklamaya çalışacağım. Bu esnada STİ’nı araştırırken karşılaşabileceğiniz birkaç yanlış bilgiden de söz edeceğim. Zira bu sektörde iş yapan kişi ve firmaların STİ terimlerini maalesef pazarlamaya alet edip hor kullanmalarından ötürü çoğu zaman bilgi zehirlenmesine maruz kalabiliyorsunuz. Kendi adıma, kavramların kafamda netliğe kavuşması ancak teknik kalıplardan kurtularak istihbarat kuramını araştırmam neticesinde gerçekleşti. Bu yüzden amacım bu alanda ilerlemek isteyen okurlarımızı olabildiğince doğru şekilde yönlendirmektir. Velhasıl, konuya giriş yapmadan önce birkaç terim ve konseptlerden bahsetmek istiyorum. Öncelikle **varlık**, **zafiyet**, **tehdit** ve **risk** kavramları neleri ifade eder onlardan başlayalım.
+Bu yazıda adını sıkça duyduğumuz **Siber Tehdit İstihbaratı (STİ veya CTI)** ile ilgili temel kavramları ele alacağız. Bu esnada STİ’nı araştırırken karşılaşabileceğiniz birkaç yanlış bilgiden de söz edeceğiz. Konuya giriş yapmadan önce birkaç terim ve konseptlerden bahsedelim. Öncelikle **varlık**, **zafiyet**, **tehdit** ve **risk** kavramları neleri ifade eder onlardan başlayalım.
 
 ### Varlık
 Bir organizasyon için değer teşkil eden kişi, mülk ve bilgilerin tamamı siber güvenlik jargonunda varlık (asset) olarak adlandırılır. **Kişi**lerden kastedilen şey personel veya müşterilerdir. **Mülk**, ‘maddi’ ve ‘maddi olmayan’ olarak iki sınıfa ayrılır. Maddi olmayan mülklere bir firmanın marka itibarı örnek olarak verilebilir. Bir firmanın ticari sırları, mülki bir yazılıma ait kaynak kodları, veri tabanı gibi şeyler ise **bilgi**ye örnek olarak verilebilir.
@@ -48,7 +48,7 @@ Diğer aşamalara geçilmeden önce yapılması gereken istihbarat çalışması
 
 1. bu alanda faaliyet gösteren unsurların (aktörler) tanımlanması. 
 2. tanımlanan aktörlerin niyetleri ortaya çıkarılarak kurumu hedef alma potansiyeli olanların tespit edilmesi. 
-3.  tespit edilen aktörlerin kabiliyetlerinin araştırılması. 
+3. tespit edilen aktörlerin kabiliyetlerinin araştırılması. 
 
 Bu sorular yanıtlandığında bize ilk sorulan sorunun da yanıtına ulaşmış oluruz.
 
@@ -100,4 +100,4 @@ Bu analiz neticesinde üç farklı seviyede istihbarat üretmek mümkündür;
 
 
 ## Sonuç
-Bu yazımızda istihbarat bilimine ait birkaç kavramdan ve istihbarat üretim sürecinden çok genel itibariyle bahsettik. Amacım bu bilgileri izah etmenin yanı sıra istihbaratın günümüzde siber güvenlikteki kullanım şekillerine de yer vermekti.
+Bu yazımızda istihbarat bilimine ait birkaç kavramdan ve istihbarat üretim sürecinden çok genel itibariyle bahsettik. Bu bilgileri izah etmenin yanı sıra istihbaratın günümüzde siber güvenlikteki kullanım şekillerine de değinmiş olduk.
