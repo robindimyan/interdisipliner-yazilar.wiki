@@ -34,7 +34,7 @@ Kılavuzda bahsi geçen göstergelerin kasıtlı manipülasyonuyla siber isnat a
 |   | İsnat Analizine Tesiri  | Taklit Edilebilirlik  | Taklit için Gereksinimler  | Saldırgan için Değiştirme Maliyeti  |
 |---|---|---|---|---|
 | Yöntemsel Karakteristik  | Orta  | Kolay  | Saldırganın TTP bilgisi  | Az  |
-| Altyapı Unsurları | Orta  | Zor  | Geçmiş saldırılarda kullanılmış sunucu, domain vs.  | Az  |
+| Altyapı Unsurları | Orta  | Zor  | Geçmiş saldırılarda kullanılmış sunucu, domain vs. altyapı unsurlarının kontrolü  | Az  |
 | **Zararlı Yazılım**  | **Fazla** (Saldırgana mahsus ise)  | **Zor**  | **Geçmiş saldırılarda kullanılmış araçlar**  | **Fazla**  |
 | Amaç/Motivasyon  | Az  | Kolay  | Geçmişte hedef alınmış kurumların ve varlıkların bilgisi  | -  |
 | Harici Kaynaklar  | -  | Zor  | Harici kaynaklara bilgi akışının kontrolü  | -  |
